@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": "python hooks/protect.py",
+        "matcher": "Write|Edit|Delete"
+      }
+    ]
+  }
+}

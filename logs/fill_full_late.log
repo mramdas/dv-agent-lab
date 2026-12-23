@@ -1,0 +1,18 @@
+UVM_INFO tb_fifo.sv(63) @ 0: start test=fill seed=21
+UVM_ERROR tb_fifo.sv(59) @ 106000: scoreboard full mismatch exp=1 act=0 count=8
+UVM_ERROR tb_fifo.sv(59) @ 116000: scoreboard count mismatch exp=8 act=9
+UVM_ERROR tb_fifo.sv(59) @ 126000: scoreboard count mismatch exp=7 act=8
+UVM_ERROR tb_fifo.sv(59) @ 126000: scoreboard rdata mismatch exp=0x15 act=0xee
+UVM_ERROR tb_fifo.sv(59) @ 136000: scoreboard count mismatch exp=6 act=7
+UVM_ERROR tb_fifo.sv(59) @ 146000: scoreboard count mismatch exp=5 act=6
+UVM_ERROR tb_fifo.sv(59) @ 156000: scoreboard count mismatch exp=4 act=5
+UVM_ERROR tb_fifo.sv(59) @ 166000: scoreboard count mismatch exp=3 act=4
+UVM_ERROR tb_fifo.sv(59) @ 176000: scoreboard count mismatch exp=2 act=3
+UVM_ERROR tb_fifo.sv(59) @ 186000: scoreboard count mismatch exp=1 act=2
+UVM_ERROR tb_fifo.sv(59) @ 196000: scoreboard count mismatch exp=0 act=1
+UVM_ERROR tb_fifo.sv(59) @ 196000: scoreboard empty mismatch exp=1 act=0 count=1
+UVM_ERROR tb_fifo.sv(223) @ 196000: TEST FAIL test=fill seed=21 errors=12
+- /mnt/c/Users/mramd/projects/AIDVCourse/dv-agent-lab/tb/tb_fifo.sv:224: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 200ns; walltime 0.003 s; speed 96.893 us/s
+- Verilator: cpu 0.002 s on 1 threads; alloced 105 MB

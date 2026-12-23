@@ -1,0 +1,10 @@
+UVM_INFO tb_fifo.sv(63) @ 0: start test=gap seed=41
+UVM_ERROR tb_fifo.sv(59) @ 116000: scoreboard count mismatch exp=8 act=7
+UVM_ERROR tb_fifo.sv(59) @ 116000: scoreboard full mismatch exp=1 act=0 count=7
+UVM_ERROR tb_fifo.sv(59) @ 116000: scoreboard rdata mismatch exp=0x5a act=0x29
+UVM_ERROR tb_fifo.sv(59) @ 126000: scoreboard count mismatch exp=7 act=6
+UVM_ERROR tb_fifo.sv(223) @ 126000: TEST FAIL test=gap seed=41 errors=4
+- /mnt/c/Users/mramd/projects/AIDVCourse/dv-agent-lab/tb/tb_fifo.sv:224: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 130ns; walltime 0.002 s; speed 77.469 us/s
+- Verilator: cpu 0.002 s on 1 threads; alloced 105 MB

@@ -1,0 +1,5 @@
+covergroup cg_fifo
+bin mid_count          hits: 1
+bin full_write         hits: 0
+bin reset_while_full   hits: 0
+bin full_and_empty     hits: 0

@@ -1,0 +1,8 @@
+UVM_INFO tb_fifo.sv(63) @ 0: start test=stale seed=31
+UVM_ERROR tb_fifo.sv(59) @ 56000: scoreboard rdata mismatch exp=0x00 act=0x3f
+UVM_ERROR tb_fifo.sv(59) @ 66000: scoreboard rdata mismatch exp=0x00 act=0x11
+UVM_ERROR tb_fifo.sv(223) @ 66000: TEST FAIL test=stale seed=31 errors=2
+- /mnt/c/Users/mramd/projects/AIDVCourse/dv-agent-lab/tb/tb_fifo.sv:224: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 70ns; walltime 0.003 s; speed 20.956 us/s
+- Verilator: cpu 0.003 s on 1 threads; alloced 105 MB

@@ -1,0 +1,6 @@
+UVM_INFO tb_fifo.sv(63) @ 0: start test=fill seed=11
+UVM_INFO tb_fifo.sv(63) @ 196000: TEST PASS test=fill seed=11
+- /mnt/c/Users/mramd/projects/AIDVCourse/dv-agent-lab/tb/tb_fifo.sv:224: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 200ns; walltime 0.002 s; speed 122.923 us/s
+- Verilator: cpu 0.002 s on 1 threads; alloced 105 MB
